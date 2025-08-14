@@ -1,0 +1,355 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="p4.css">
+    <style>
+       
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        
+        .row {
+            display: flex;
+            flex-wrap: nowrap;
+            border: 2px solid black;
+            margin-bottom: -2px; 
+        }
+
+        .cell {
+            border-right: 2px solid black;
+            padding: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .cell:last-child {
+            border-right: none;
+        }
+        
+
+
+
+        .full-width { width: 100%; }
+
+        .name-col { width: 75%; }
+        .birth-col { width: 25%; }
+
+        .en_id { width: 20%; }
+        .pass_id { width: 60%; }
+        .ar_id { width: 20%; }
+
+        .pob {width: 20%;}
+        .pod_ar{width: 20%;}
+        .ci_en{width: 35%;}
+        .cou_en{width: 25%;}
+
+        .nat_en{width: 20%;}
+        .nat_ar{width: 20%;}
+        .emp{width: 60%;}
+
+        .que_en{width: 20%;}
+        .que_ar{width: 20%;}
+        .an{width: 60%;}
+
+        .AH_en{width: 20%;}
+        .AH_ar{width: 20%;}
+        .coun{width: 15%;}
+        .city{width:15%;}
+        .str{width: 30%;}
+
+
+     
+        .dual-text {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+        }
+        .dual-text span:first-child {
+            direction: ltr;
+            text-align: left;
+        }
+        .dual-text span:last-child {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .small-box {
+          width: 10px;       
+          height: 10px;      
+           border: 2px solid black; 
+           display: inline-block;  
+          cursor: pointer;         
+        }
+
+        
+  
+
+
+
+        @media (max-width: 100px) {
+            .column {
+                flex-direction: row;
+            }
+            .cell {
+                width: 100% !important;
+                border-right: none;
+                border-bottom: 2px solid black;
+            }
+            .cell:last-child {
+                border-bottom: none;
+            }
+            .dual-text {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 3px;
+            }
+            .dual-text span:last-child {
+                text-align: left;
+            }
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="row">
+        <div class="cell full-width">
+            <div class="dual-text">
+                <span>personal details to be completed by the client</span>
+                <span>بيانات شخصية تُملأ بواسطة العميل</span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell birth-col">
+            <div class="dual-text">
+                <span>Date of Birth</span>
+                <span>تاريخ الميلاد</span>
+            </div>
+        </div>
+        <div class="cell name-col">
+            <div class="dual-text">
+                <span>Name</span>
+                <span>الاسم</span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell en_id">
+            <div class="dual-text">
+                <span>ID type & NO</span>
+            </div>
+        </div>
+        <div class="cell pass_id">
+            <div class="dual-text">
+                <span>(National ID - passport)<br>Issued by &nbsp;&nbsp;&nbsp;, on &nbsp;&nbsp;&nbsp;, valid Until</span>
+                <span>(بطاقه رقم قومي - جواز السفر) رقم<br>صادره من &nbsp;&nbsp;&nbsp; بتاريخ &nbsp;&nbsp;&nbsp; مدة الصلاحية</span>
+            </div>
+        </div>
+        <div class="cell ar_id">
+            <div class="dual-text">
+                <span>نوع الوثيقه و رقمها</span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell pob">
+            <div class="dual-text">
+                <span>Place of Birth</span>
+            </div>
+        </div>
+        <div class="cell cou_en">
+            <div class="dual-text">
+                <span>country</span>
+                <span>الدوله</span>
+            </div>
+        </div>
+        <div class="cell ci_en">
+            <div class="dual-text">
+                <span>city</span>
+                <span>المدينة</span>
+            </div>
+        </div>
+        <div class="cell pod_ar">
+            <div class="dual-text">
+                <span>محل الميلاد </span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell nat_en">
+            <div class="dual-text">
+                <span>Nationality</span>
+            </div>
+        </div>
+        <div class="cell emp">
+        </div>
+        <div class="cell nat_ar">
+            <div class="dual-text">
+                <span>الجنسية</span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell que_en">
+            <div class="dual-text">
+                <span>Do you have Other Nationalities?</span>
+            </div>
+        </div>
+        <div class="cell an">
+            <div class="dual-text">
+                <span>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span> Yes Please Specify:<b></b> </span>
+                    </div>
+                    <br>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span>No</span>
+                    </div>
+                </span>
+                <span>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span> نعم,ماهي؟</span>
+                    </div>
+                    <br>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span>لا</span>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="cell que_ar">
+            <div class="dual-text">
+                <span>هل لديك جنسيات أخرى؟</span>    
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell HA_en">
+            <div class="dual-text">
+                <span>Home Address </span>
+            </div>
+        </div> 
+        <div class="cell coun">
+            <div class="dual-text">
+                <p>country </p><br>
+                <p>المدينه</p>
+            </div>
+        </div>
+        <div class="cell city">
+            <div class="dual-text">
+                <p>city</p><br>
+                <p>المدينه</p>
+            </div>
+        </div>
+        <div class="cell str">
+            <div class="dual-text">
+                <p>Street-District</p><br>
+                <p>الشارع-حي</p>
+            </div>
+        </div>
+        <div class="cell HA_ar">
+            <div class="dual-text">
+                <p>عنوان المنزل/محل اإلقامة</p>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell HA_en">
+            <div class="dual-text">
+                <span>Correspondence Address </span>
+            </div>
+        </div> 
+        <div class="cell coun">
+            <div class="dual-text">
+                <p>country </p><br>
+                <p>المدينه</p>
+            </div>
+        </div>
+        <div class="cell city">
+            <div class="dual-text">
+                <p>city</p><br>
+                <p>المدينه</p>
+            </div>
+        </div>
+        <div class="cell str">
+            <div class="dual-text">
+                <p>Street-District</p><br>
+                <p>الشارع-حي</p>
+            </div>
+        </div>
+        <div class="cell HA_ar">
+            <div class="dual-text">
+                <p>عنوان المراسلت</p>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell que_en">
+            <div class="dual-text">
+                <span>Do you have Residency in other country?</span>
+            </div>
+        </div>
+        <div class="cell an">
+            <div class="dual-text">
+                <span>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span> Yes Please Specify:<b></b> </span>
+                    </div>
+                    <br>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span>No</span>
+                    </div>
+                </span>
+                <span>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span> نعم,ماهي؟</span>
+                    </div>
+                    <br>
+                    <div class="box-with-text">
+                        <div class="small-box"></div>
+                        <span>لا</span>
+                    </div>
+                </span>
+            </div>
+        </div>
+        <div class="cell que_ar">
+            <div class="dual-text">
+                <span>هل لديك حق اإلقامة في بلد آخر؟</span>    
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell full-width">
+            <div class="dual-text">
+                <span>E-mail</span>
+                <span>البريد اإللكتروني</span>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="cell birth-col">
+            <div class="dual-text">
+                <span>Occupation</span>
+                <span>الوظيفة</span>
+            </div>
+        </div>
+        <div class="cell name-col">
+            <div class="dual-text">
+                <span> Employer</span>
+                <span>جهة العمل</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

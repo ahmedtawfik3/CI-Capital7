@@ -1,0 +1,115 @@
+To convert your provided HTML code into a responsive format, we will implement a few key changes. This includes adding a viewport meta tag, using CSS for responsive design, and ensuring that the table layout adapts to different screen sizes. Below is the modified HTML code along with the necessary CSS.
+
+### Responsive HTML Code
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Contract Terms</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        .p3 {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            vertical-align: top;
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        @media (max-width: 768px) {
+            td {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+                border: none;
+                margin-bottom: 20px;
+            }
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        b {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="p3">
+        <table class="Page3">
+            <tr>
+                <td>
+                    <p><b>Terms of the Contract</b><br>
+                    On this day [ ] corresponding to [ ] <br>
+                    this Contract was entered into by and between:<br>
+                    (1) Commercial International Brokerage Co. (S.A.E) Capital Market Authority 
+                    license No. [233 dated July 26 / 1998], with its head office located at ...........
+                    ....................................................................................................................................
+                    .................................<br><br>
+                    Represented herein by ...................................................................................<br>
+                    in his/her capacity as its ................................................................................
+                    , referred to hereinafter as:
+                    <br><b>the «Broker» or «First Party»</b>
+                    (2) Mr/Mrs. [ ] <br>
+                    (as per the Account Opening Form), and in accordance with the particulars<br> 
+                    stipulated herein, referred to hereinafter as: <br>
+                    <b>the «Client» or «Second Party»</b>
+
+                    <br>
+                    <br>
+                    <b>Preamble </b> 
+                    <br>
+                    Whereas, the Broker is a licensed securities brokerage company and the 
+                    Client - the Second Party - wishes to deal in securities through the Broker; and 
+                    Whereas, the Client wishes to benefit from the additional services provided by 
+                    the Broker, including investment researches and studies, registration of shares 
+                    and the payment of due installments related thereto, as well as the conversion 
+                    of certificates into deeds.
+                    Therefore, and after declaring having full legal capacity and authority to 
+                    execute this Contract, the Parties agree on The follows:
+                    <br><br>
+                    <b>Article 1</b>
+                    <br>
+                    The abovementioned Preamble, together with the personal and supplementary 
+                    information stipulated in the forms attached hereto, represent an integral part 
+                    of this Contract and one of its Components.
+                    <br><br>
+                    <b>Article 2</b>
+                    <br>
+                    <b>Client’s Representations, Warranties & Liabilities</b>
+                    <br>
+                    1 - The Client shall issue instructions to the Broker for the purchase and sale of 
+                    securities, by hand delivery or facsimile, and may also issue such instructions 
+                    by telephone or e-mail (as per the relevant Capital Market Authority approval 
+                    dated 20 / 3 / 2001), as well as registering such instructions through the Broker 
+                    by means of the telephone recording system and orders book,
+                    </p>
+                    </td>
+                    </tr>
+                    </table>
+                    </div>
+                    </body>
+</html>

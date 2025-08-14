@@ -1,0 +1,158 @@
+.ciMain  {
+color: rgb(60, 148, 230);
+text-align: center;
+margin-top: 150;
+font-size: 35px;
+}
+fieldset {
+background-color: rgb(55, 156, 238);
+ }
+.my-IMG {
+float: left;
+}
+.page2 {
+color: black;
+}
+.XCI {
+color: black; 
+font-size: 1vw ;
+text-align: right;
+margin-right: 40px;
+margin-left: 40px;
+
+}
+.p5{
+font-size: 1vw ;
+}
+.hr {
+height: 1px;
+background-color: black;
+text-align: right; 
+}
+.ZCI
+{
+    color: black;
+}
+.p1 
+{
+    color: black; 
+font-size: 1vw ;
+text-align: left;
+margin-right: 40px;
+
+margin-left: 40px;
+
+
+}
+.p2 {   color: black; 
+font-size: 1vw ;
+text-align: left;
+margin-right: 40px;
+
+margin-left: 40px;
+}
+
+.Class3 {
+display: flex;
+justify-content: space-between;
+font-size: 1vw ;
+text-align: left;
+margin-right: 40px;
+
+margin-left: 40px;
+
+}
+
+.P3 {
+color: black; 
+font-size: 1vw ;
+text-align: left;
+margin-right: 40px;
+
+margin-left: 40px;
+
+}
+
+.QCI {
+     color: black;
+}
+.x1
+{
+    color: black; 
+font-size: 1vw ;
+text-align: right;
+margin-right: 40px;
+
+margin-left: 40px;
+
+}
+
+.BCI {
+display: flex;
+justify-content: space-between;
+font-size: 1vw ;
+text-align: right;
+margin-right: 40px;
+
+margin-left: 40px;
+
+}
+
+.p7 {
+    color: black; 
+font-size: 1vw ;
+text-align: right;
+margin-right: 40px;
+
+margin-left: 40px;
+
+
+}
+.page3 {
+display: flex;
+color: black; 
+font-size: 1vw ;
+text-align: left;
+margin-right: 40px;
+
+margin-left: 40px;
+
+width: 100%;
+border-collapse: collapse;
+flex-direction: row;
+        
+}
+.p31{
+        color: black; 
+font-size: 1vw ;
+text-align: right;
+margin-right: 40px;
+
+margin-left: 40px;
+}
+
+
+
+
+@media (max-width: 1024px) {
+            
+    .Class3,.BCI ,.page3
+    {
+    width: 100%;
+
+    }
+    td {
+                display: block;
+                width: 100%;
+                box-sizing: border-box;
+                border: none;
+                margin-bottom: 20px;
+                flex-direction: row;
+            }
+
+
+        }
+
+
+        
+
